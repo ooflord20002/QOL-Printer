@@ -10,7 +10,7 @@ Since shirt printing is brand new, please let me know if there are any issues wi
 Please respawn the printer invention, and download the new script, as the printer now uses 60% less data, and prints 3x as fast, while still being as high quality as possible!
 
 I am aware that the published printer invention has a few issues, I will be fixing them as I go, and if you find any it'd be great if you messaged me, thanks. The issues I know of are:
-None
+Broken Subtitle
 
 # FYI
 When spawning the printer, the first thing you should do is delete the square canvas and spawn your own, as the other one can not be saved because it's part of the invention.
