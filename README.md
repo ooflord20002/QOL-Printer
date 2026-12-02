@@ -1,4 +1,7 @@
-# Slop Tutorial
+# Super VIP MVP Triple T Slop Tutorial
+https://www.youtube.com/watch?v=-iBqp3ZKWnQ
+
+# Or My Awesome Shorter Tutorial That Explains Nothing
 https://www.youtube.com/watch?v=0TGe4h1hVQE
 
 # QOL-Printer
